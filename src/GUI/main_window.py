@@ -127,7 +127,7 @@ class Main(tk.Frame):
         configs['general']['modpackName'] = self.entry_name.get()
         configs['general']['modpackVersion'] = self.entry_version.get()
         print(configs)
-        change_version.DataToFile(configs,"Path")
+        change_version.DataToFile(configs,filepath)
         #self.transient(master)   #Set window to be top of main Window
 
         #self.grab_set()          #Hijacks the commands from Main Window(Prevents any inputs on main window)
